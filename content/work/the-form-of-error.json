@@ -1,8 +1,16 @@
 {
   "modules": [
     {
+      "type": "video",
+      "src": "https://www.youtube-nocookie.com/embed/tpPUKmBcZAY?rel=0",
+      "ratio": 56.25,
+      "caption": {
+        "title": "CTS 잔여데이터 관리국 부서 소개 (CTS Residual Data Management Bureau)"
+      }
+    },
+    {
       "type": "image",
-      "img": "foe-0001",
+      "img": "foe-0002",
       "caption": {
         "ko": "전시전경",
         "en": "installation view",
@@ -10,30 +18,8 @@
       }
     },
     {
-      "type": "row",
-      "items": [
-        {
-          "type": "image",
-          "img": "foe-0002"
-        },
-        {
-          "type": "image",
-          "img": "foe-0003"
-        }
-      ]
-    },
-    {
-      "type": "row",
-      "items": [
-        {
-          "type": "image",
-          "img": "foe-0004"
-        },
-        {
-          "type": "image",
-          "img": "foe-0005"
-        }
-      ]
+      "type": "image",
+      "img": "foe-0003"
     },
     {
       "type": "row",
@@ -105,8 +91,17 @@
       ]
     },
     {
-      "type": "image",
-      "img": "foe-0013"
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0005"
+        },
+        {
+          "type": "image",
+          "img": "foe-0013"
+        }
+      ]
     },
     {
       "type": "video",
