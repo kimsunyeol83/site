@@ -1,0 +1,223 @@
+{
+  "modules": [
+    {
+      "type": "image",
+      "img": "foe-0001",
+      "caption": {
+        "ko": "전시전경",
+        "en": "installation view",
+        "inline": true
+      }
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0002"
+        },
+        {
+          "type": "image",
+          "img": "foe-0003"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0004"
+        },
+        {
+          "type": "image",
+          "img": "foe-0005"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0006",
+          "caption": {
+            "title": "CTS – 보류된 시간 (CTS – Suspended Time)",
+            "ko": "수집 오브제, 흙, 식물, 트레이, 아두이노, 카메라 모듈, 로컬 AI 판정 프로그램, 디스플레이, 문서, 알루미늄 프로파일, 복층형 폴리카보네이트 _ 가변설치 _ 2026",
+            "en": "Collected objects, soil, plants, trays, Arduino, camera module, local AI judgment program, displays, documents, aluminium profiles, twin-wall polycarbonate _ variable installation _ 2026"
+          }
+        },
+        {
+          "type": "image",
+          "img": "foe-0007",
+          "caption": {
+            "title": "CTS – 보류된 시간 (CTS – Suspended Time)",
+            "sep": " - ",
+            "ko": "디테일 이미지",
+            "en": "detail",
+            "inline": true
+          }
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "img": "foe-0008"
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0009",
+          "caption": {
+            "title": "CTS – 보류된 시간 (CTS – Suspended Time)",
+            "sep": " - ",
+            "ko": "로컬 AI 판정 화면(CAM_01)",
+            "en": "local AI judgment display (CAM_01)",
+            "inline": true
+          }
+        },
+        {
+          "type": "image",
+          "img": "foe-0010",
+          "caption": {
+            "title": "CTS – 보류된 시간 (CTS – Suspended Time)",
+            "sep": " - ",
+            "ko": "로컬 AI 판정 화면(CAM_02)",
+            "en": "local AI judgment display (CAM_02)",
+            "inline": true
+          }
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0011"
+        },
+        {
+          "type": "image",
+          "img": "foe-0012"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "img": "foe-0013"
+    },
+    {
+      "type": "video",
+      "src": "https://www.youtube-nocookie.com/embed/MnQSnxMFx-U?rel=0",
+      "ratio": 56.25,
+      "caption": {
+        "title": "CTS – 선택받지 못한 미래 (CTS – An Unchosen Future)",
+        "ko": "영상",
+        "en": "Video",
+        "inline": true
+      }
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0014",
+          "caption": {
+            "title": "CTS – 선택받지 못한 미래 (CTS – An Unchosen Future)",
+            "ko": "생성형 AI 단채널 영상(애너글리프 3D), 적청 안경 / ESP32, 전자잉크 디스플레이, 알루미늄 프로파일, 복층형 폴리카보네이트 _ 00:06:03(6분 3초), 가변설치 _ 2026",
+            "en": "Single-channel generative AI video (anaglyph 3D), red-cyan glasses / ESP32, e-paper displays, aluminium profiles, twin-wall polycarbonate _ 00:06:03 (6 min. 3 sec.), variable installation _ 2026"
+          }
+        },
+        {
+          "type": "image",
+          "img": "foe-0015"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0016"
+        },
+        {
+          "type": "image",
+          "img": "foe-0017"
+        },
+        {
+          "type": "image",
+          "img": "foe-0018"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0019",
+          "caption": {
+            "title": "CTS – 보통의 자세 (CTS – The Normal Pose)",
+            "ko": "라즈베리파이, 카메라 모듈, 포즈 판정 프로그램, 디스플레이, 관찰 기록지, 촬영용 배경지, 알루미늄 프로파일 _ 가변설치 _ 2026",
+            "en": "Raspberry Pi, camera module, pose-judgment program, display, observation records, photographic backdrop, aluminium profiles _ variable installation _ 2026"
+          }
+        },
+        {
+          "type": "image",
+          "img": "foe-0020"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0021"
+        },
+        {
+          "type": "image",
+          "img": "foe-0022"
+        },
+        {
+          "type": "image",
+          "img": "foe-0023"
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0024"
+        },
+        {
+          "type": "image",
+          "img": "foe-0025"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<p class=\"c\"><strong>작가노트</strong></p>\n<p class=\"c\">The Form of Error (2026)</p>\n<p>실패는 시스템의 고장이 아니라, 시스템이 정상적으로 작동하는 과정에서 생산하는 잔여와 공백, 주변화다. 《실패의 지형》은 기술, 행정, 도시개발이라는 서로 다른 시스템이 정상적으로 작동하며 남긴 잔여와 공백을 추적하는 설치 프로젝트다. 대전에서 국가가 설계한 미래(대전엑스포 과학공원), 국가가 운영한 행정(구 충남도청), 도시가 개발되고 쇠퇴하는 과정(소제동)을 조사하고, 그 흔적을 하나의 전시장 안에 재배열한다.</p>\n<p>조사는 작가의 연작에 등장하는 가상 기업 CTS(CatastroTech Solutions)의 부설기관인 잔여데이터 관리국의 업무로 수행된다. 관리국은 도시와 국가, 행정이 이미 끝낸 판정을 다시 조사하고, 그 판정이 어떻게 만들어지고 어디에서 멈추는지를 기록한다. 관객은 전시장의 판정 장치 앞에서 그 시스템이 오늘도 사람과 사물을 분류하는 방식을 직접 겪는다.</p>"
+    },
+    {
+      "type": "row",
+      "items": [
+        {
+          "type": "image",
+          "img": "foe-0026"
+        },
+        {
+          "type": "image",
+          "img": "foe-0027"
+        }
+      ]
+    }
+  ]
+}
