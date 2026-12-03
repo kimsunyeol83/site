@@ -30,6 +30,15 @@ const strip = (h) => h.replace(/<[^>]+>/g, '').trim();
 function captionHtml(c) {
   if (!c) return '';
   if (typeof c === 'string') return c;
+  // 작품 캡션(제목 + 다음 줄 설명): 첫 줄 "제목, 연도", 둘째 줄 재료·크기, 셋째 줄 영문.
+  // 설명 끝의 "_ 2026" 같은 연도는 첫 줄로 올린다. 글 자체는 바꾸지 않는다.
+  if (c.title && c.ko && !c.inline) {
+    const yr = /\s*_\s*((?:19|20)\d{2})\s*$/;
+    const m = c.ko.match(yr);
+    const ko = m ? c.ko.replace(yr, '') : c.ko;
+    const en = c.en ? (m ? c.en.replace(yr, '') : c.en) : '';
+    return `<strong>${esc(c.title)}</strong>${m ? `, ${m[1]}` : ''}<span class="cap-line">${esc(ko)}</span>${en ? `<span class="cap-en" lang="en">${esc(en)}</span>` : ''}`;
+  }
   let h = c.title ? `<strong>${esc(c.title)}</strong>` : '';
   if (c.ko) h += (c.title ? esc(c.sep || ' _ ') : '') + esc(c.ko);
   if (c.en) h += c.inline ? ` <span lang="en">(${esc(c.en)})</span>` : `<span class="cap-en" lang="en">${esc(c.en)}</span>`;
