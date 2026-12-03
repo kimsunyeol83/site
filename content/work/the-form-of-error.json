@@ -1,6 +1,10 @@
 {
   "modules": [
     {
+      "type": "text",
+      "html": "<p>《실패의 지형》은 가상 기업 CTS(CatastroTech Solutions)의 부설기관 &#39;잔여데이터 관리국&#39;이 대전을 첫 조사지로 삼아 수행한 리서치 프로젝트다. 관리국은 시스템이 정상적으로 작동하는 과정에서 생산하는 잔여와 공백, 주변화된 것들을 조사하고 기록한다. 잔여를 새로 발견하는 것이 아니라, 도시와 국가, 행정이 이미 끝낸 판정을 다시 조사하고 그 판정이 어떻게 만들어지고 어디에서 멈추는지를 기록한다.</p>\n<p>2026년 대전테미예술창작센터 입주 기간 동안 소제동 철도관사촌, 대전엑스포 과학공원, 구 충남도청 일대를 반복해서 답사하며 이동 경로를 기록하고 사물과 이미지, 언어를 수집했다. 수집물은 과거를 증명하는 유물이 아니라 관리국의 규칙과 판정 체계를 이루는 재료가 되며, 등록 카드와 문서, 로컬 AI 판정 장치를 거쳐 세 개의 설치 작업 〈CTS – 보류된 시간〉, 〈CTS – 선택받지 못한 미래〉, 〈CTS – 보통의 자세〉로 이어졌다.</p>\n<p class=\"gap\" lang=\"en\"><em>The Form of Error</em> is a research project carried out by the Residual Data Management Bureau, an affiliate of the fictional corporation CTS (CatastroTech Solutions), with Daejeon as its first survey site. The Bureau investigates and records the residue, voids and marginalised things that systems produce in the course of operating normally. It does not set out to discover residue; instead, it re-examines judgments that the city, the state and the administration have already made, and records how those judgments are formed and where they come to a halt.</p>\n<p lang=\"en\">During the 2026 residency at Artist Residency TEMI, the former railway officials&#39; housing in Soje-dong, the Daejeon Expo Science Park and the area around the former Chungcheongnam-do Provincial Office were surveyed repeatedly: routes were recorded, and objects, images and language were collected. The collected materials are presented not as relics that prove the past but as the material of the Bureau&#39;s rules and system of judgment. Passing through registration cards, documents and a local AI judgment device, they led to three installations: <em>CTS – Suspended Time</em>, <em>CTS – An Unchosen Future</em> and <em>CTS – The Normal Pose</em>.</p>"
+    },
+    {
       "type": "video",
       "src": "https://www.youtube-nocookie.com/embed/tpPUKmBcZAY?rel=0",
       "ratio": 56.25,
