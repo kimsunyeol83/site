@@ -254,6 +254,10 @@
       "type": "image",
       "img": "foe-0026",
       "narrow": true
+    },
+    {
+      "type": "text",
+      "html": "<p class=\"c\"><a href=\"https://cts-catastrotechsolutions.vercel.app/bureau/\" target=\"_blank\" rel=\"noopener\">CTS 잔여데이터 관리국 →</a></p>"
     }
   ]
 }
