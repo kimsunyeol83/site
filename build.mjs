@@ -217,15 +217,33 @@ ${modules(data.modules)}
         break;
       } else break;
     }
-    return { id: `text-${i + 1}`, titles, author };
+    return { id: `text-${i + 1}`, titles, author, headLines: titles.length + (author ? 1 : 0) };
   });
+  // 글 머리말: 목록과 같은 양식으로 한 줄에 제목 왼쪽, 필자 오른쪽. 둘째 제목 줄이 있으면 그 아래 작게.
+  const essayHtml = (e, m) => {
+    const lines = e.html.split('\n');
+    const raw = lines.slice(0, m.headLines);
+    const inner = (l) => l.replace(/^<p[^>]*>([\s\S]*)<\/p>$/, '$1').replace(/^<strong>([\s\S]*)<\/strong>$/, '$1');
+    const titleLines = raw.filter((l) => /class="(?:gap )?c"/.test(l)).map(inner);
+    const authorLine = raw.find((l) => /class="(?:gap )?r"/.test(l));
+    const head = `<header class="essay__head"><div class="essay__headrow"><h2 class="essay__title">${titleLines[0]}</h2>${
+      authorLine ? `<span class="essay__author">${inner(authorLine)}</span>` : ''
+    }</div>${titleLines.slice(1).map((t) => `<p class="essay__sub">${t}</p>`).join('')}</header>`;
+    return [head, ...lines.slice(m.headLines)].join('\n');
+  };
   // 목록의 항목을 누르면 주소 끝에 #text-N 이 붙고, 그 글만 보인다(css 의 .essay:target).
   // 글 끝의 "목록으로"는 #texts 로 가서 글을 닫고 목록으로 돌아간다.
   const body = `    <div class="texts" id="texts">
       <ol class="texts__index">
-${meta.map((m) => `        <li><a href="#${m.id}"><span>${m.titles.join(' — ')}</span><span class="texts__author">${m.author}</span></a></li>`).join('\n')}
+${meta
+  .map(
+    // 목록은 한 줄 양식으로 맞춘다: 첫 제목 줄(전시서문은 "<전시명> 전시서문 (연도)", 비평은 "글 제목 (연도)") + 필자 이름.
+    // 둘째 제목 줄과 필자의 소속·직함 괄호는 글을 열었을 때만 보인다.
+    (m) => `        <li><a href="#${m.id}"><span class="texts__title">${m.titles[0]}</span><span class="texts__author">${m.author.replace(/\s*\(.*\)\s*$/, '')}</span></a></li>`
+  )
+  .join('\n')}
       </ol>
-${essays.map((e, i) => `      <article class="prose essay" id="${meta[i].id}">\n${e.html}\n<p class="essay__back"><a href="#texts">목록으로</a></p>\n      </article>`).join('\n')}
+${essays.map((e, i) => `      <article class="prose essay" id="${meta[i].id}">\n${essayHtml(e, meta[i])}\n<p class="essay__back"><a href="#texts">목록으로</a></p>\n      </article>`).join('\n')}
     </div>`;
   write('/text/', page({ title: 'Text', pathName: '/text/', body }));
 }

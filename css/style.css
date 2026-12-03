@@ -115,17 +115,28 @@ main { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) 5rem; min-height: 70vh; }
 .texts { max-width: var(--read); margin: 0 auto; scroll-margin-top: 7rem; }
 .texts__index { list-style: none; margin: 0 0 clamp(2.5rem, 7vw, 5rem); padding: 0; border-top: 1px solid var(--line); }
 .texts__index a {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 0.25rem 1.5rem; flex-wrap: wrap;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 0.25rem 1.5rem;
   padding: 0.85rem 0; border-bottom: 1px solid var(--line); text-decoration: none;
+}
+/* 목록은 항목마다 제목 왼쪽, 필자 오른쪽. 넓은 화면에서는 한 줄, 좁은 화면(휴대폰)에서는 긴 제목만 왼쪽 칸 안에서 줄을 바꾸고 필자는 계속 오른쪽에 있다. */
+.texts__title { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.texts__author { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .texts__title { white-space: normal; }
 }
 .texts__index a:hover span:first-child { text-decoration: underline; }
 .texts__index a[aria-current="true"] span:first-child { font-weight: 600; }
 .texts__author { color: var(--muted); font-size: 0.875rem; white-space: nowrap; }
 .essay { display: none; scroll-margin-top: 7rem; }
 .essay:target { display: block; }
-.essay p.c { font-size: 1.1875rem; line-height: 1.45; margin-bottom: 0.4em; }
-.essay p.r { color: var(--muted); margin-bottom: 2.2em; }
-.essay p.r strong { font-weight: 400; }
+/* 글 머리말: 제목 왼쪽, 필자 오른쪽(목록과 같은 양식). 둘째 제목 줄이 있으면 그 아래 작게. */
+.essay__head { margin-bottom: 2.2em; }
+.essay__headrow { display: flex; justify-content: space-between; align-items: baseline; gap: 0.25rem 1.5rem; }
+.essay__title { min-width: 0; }
+.essay__author { flex-shrink: 0; }
+.essay__title { margin: 0; font-size: 1.1875rem; font-weight: 600; line-height: 1.45; }
+.essay__author { color: var(--muted); font-size: 0.9375rem; white-space: nowrap; }
+.essay .essay__sub { margin: 0.3em 0 0; color: var(--muted); }
 .essay .essay__back { margin: 3em 0 0; font-size: 0.875rem; }
 .essay__back a { color: var(--muted); text-decoration: none; }
 .essay__back a:hover { color: var(--fg); text-decoration: underline; }
