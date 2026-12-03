@@ -131,7 +131,8 @@ const figure = (m, sizes, extra = '') => {
   let inner = img(m.img, { sizes, alt });
   if (m.link) inner = `<a href="${esc(m.link)}" target="_blank" rel="noopener">${inner}</a>`;
   const style = extra === 'row' && d ? ` style="flex:${(d.w / d.h).toFixed(4)}"` : '';
-  return `<figure class="fig${m.link ? ' fig--link' : ''}"${style}>${inner}${m.caption ? `<figcaption>${captionHtml(m.caption)}</figcaption>` : ''}</figure>`;
+  // narrow: 세로 사진·문서 한 장을 가운데에 좁게(잘리지 않음)
+  return `<figure class="fig${m.link ? ' fig--link' : ''}${m.narrow ? ' fig--narrow' : ''}"${style}>${inner}${m.caption ? `<figcaption>${captionHtml(m.caption)}</figcaption>` : ''}</figure>`;
 };
 
 function modules(mods) {

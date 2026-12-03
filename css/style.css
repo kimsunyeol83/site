@@ -94,6 +94,7 @@ main { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) 5rem; min-height: 70vh; }
 /* 캡션: 작품 제목은 굵게, 영어 설명은 다음 줄에 */
 .fig figcaption strong { font-weight: 700; color: var(--fg); }
 .cap-en, .cap-line { display: block; }
+.fig--narrow { max-width: min(100%, 36rem); margin-left: auto; margin-right: auto; }
 .row { display: flex; gap: clamp(0.5rem, 1.5vw, 1.25rem); align-items: flex-start; }
 .row > .fig { min-width: 0; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(0.5rem, 1.5vw, 1.25rem); }
